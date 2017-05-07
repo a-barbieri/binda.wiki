@@ -26,4 +26,4 @@ Finally run the installatino process:
 $ rails generate binda:install
 ```
 
-### Install demo application
+### Install demo application (TODO)
