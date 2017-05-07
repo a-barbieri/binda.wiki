@@ -21,8 +21,7 @@ And then execute:
 $ bundle install
 ```
 
-Or install it yourself as:
+Finally run the installatino process:
 ```bash
-$ gem install binda
 $ rails generate binda:install
 ```
