@@ -2,7 +2,6 @@
 >
 > Please refer to the [official documentation](https://github.com/lacolonia/binda/wiki)
 
-### Installation
 Add this line to your application's Gemfile:
 
 ```ruby
@@ -14,7 +13,7 @@ And then execute:
 $ bundle install
 ```
 
-Finally run the installatino process:
+Finally run the installation process:
 ```bash
 $ rails generate binda:install
 ```
