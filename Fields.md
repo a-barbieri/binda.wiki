@@ -16,7 +16,7 @@ Every field setting is based on a field type. You can create several field setti
 | Select (TODO) | Store one or multiple values based on a list of elements. |
 | Color (TODO) | Store an RGB color. |
 | Date | Store a date. |
-| Time | Store a time. |
+| Time (TODO) | Store a time. |
 | Repeater | Store multiple instances of a field or a collection of fields |
 
 
@@ -61,3 +61,36 @@ Here below a list of helpers. These helpers are methods of the `Binda:Component`
 |---|---|
 |`has_date( slug )`| Returns `true/false` |
 |`get_date( slug )`| Returns the date in `datetime` format. Use [`strftime`](https://apidock.com/rails/ActiveSupport/TimeWithZone/strftime) to change date format. |
+
+| Repeater ||
+|---|---|
+|`has_repeater( slug )`| Returns `true/false`|
+|`get_repeater( slug )`| Returns an array of repeaters. See next session for more details. |
+
+### Repeaters
+Every field settings generate a single field instance. Repeaters are group of fields that can have more than one field instance. On the field setting side you can add to a repeater as many fields as you need. On the component side you have the possibility to create several instances of the same group of fields belonging to that repeater.
+
+An example: imagine you setup a repeater with two children, a string and a asset field.
+```
+page (structure)
+|__ default details (field_group)
+    |__ slide (repeater)
+        |__ title (string)
+        |__ image (asset)
+```
+Then on the component editor you can
+```
+My first page (component)
+|__ slide_1
+    |__ 'My first slide'
+    |__ img_1.png
+|__ slide_2
+    |__ 'My second slide'
+    |__ img_2.png
+|__ slide_3
+    |__ 'My last slide'
+    |__ img_999.png
+
+```
+
+The repeater model `Binda::Repeater` can make use of any of the [helper](#component-helpers) listed above.
