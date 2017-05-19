@@ -18,6 +18,9 @@ Finally run the installation process:
 $ rails generate binda:install
 ```
 
+### IMPORTANT
+Installation must be done once on `development` environment to avoid conflicts.
+
 ### Install demo application (TODO)
 
 ### Requirements
