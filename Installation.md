@@ -19,7 +19,7 @@ $ rails generate binda:install
 ```
 
 ### IMPORTANT
-Installation must be done once on `development` environment to avoid conflicts.
+Installation must be done once on `development` environment to avoid conflicts. (TODO check conflicts)
 
 ### Install demo application (TODO)
 
