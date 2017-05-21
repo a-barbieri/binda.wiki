@@ -1,6 +1,4 @@
-### Index
-
-A guide to Binda:
+### Wiki Index
 
 - [Installation](https://github.com/a-barbieri/binda/wiki/Installation)
 - [Structures](https://github.com/a-barbieri/binda/wiki/Structures)
@@ -10,6 +8,6 @@ A guide to Binda:
 - [Texts](https://github.com/a-barbieri/binda/wiki/Text)
 - [Users](https://github.com/a-barbieri/binda/wiki/Users)
 
-Advanced topics:
+### Advanced topics
 
 - [How to create a form of nested components](https://github.com/a-barbieri/binda/wiki/How-to-create-a-form-of-nested-components)
