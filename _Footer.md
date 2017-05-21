@@ -1,4 +1,4 @@
-### Wiki Index
+### Binda Wiki Index
 
 - [Installation](https://github.com/a-barbieri/binda/wiki/Installation)
 - [Structures](https://github.com/a-barbieri/binda/wiki/Structures)
