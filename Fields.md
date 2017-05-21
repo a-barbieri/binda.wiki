@@ -54,8 +54,8 @@ Here below a list of helpers. These helpers are methods of the `Binda:Component`
 | Asset | |
 |---|---|
 |`has_image( slug )`| Returns `true/false`.|
-|`get_image_url( slug )`| Returns the url of the image. |
-|`get_image_path( slug )`| Returns the path of the image. |
+|`get_image_url( slug, size )`| Returns the url of the image. The sizes available are `thumb` (200x200), `medium` (700x700), `large` (1400x1400). If no size is provided the method will return the original image size. |
+|`get_image_path( slug, size )`| Returns the path of the image. The sizes available are `thumb` (200x200), `medium` (700x700), `large` (1400x1400). If no size is provided the method will return the original image size. |
 
 | Date ||
 |---|---|
@@ -91,6 +91,14 @@ My first page (component)
     |__ 'My last slide'
     |__ img_999.png
 
+```Ruby
+The code can be something like this:
 ```
+@page.get_repeater('slide').each do |slide|
+  slide.title
+  slide.get_image_path
+end
+```
+
 
 The repeater model `Binda::Repeater` can make use of any of the [helper](#component-helpers) listed above.
