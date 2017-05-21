@@ -96,6 +96,8 @@ My first page (component)
 The code can be something like this:
 
 ```Ruby
+@page = Binda::Component.find_by('slug', 'my-first-page')
+
 @page.get_repeater('slide').each do |slide|
   slide.title
   slide.get_image_path
