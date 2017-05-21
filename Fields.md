@@ -91,9 +91,11 @@ My first page (component)
     |__ 'My last slide'
     |__ img_999.png
 
-```Ruby
-The code can be something like this:
 ```
+
+The code can be something like this:
+
+```Ruby
 @page.get_repeater('slide').each do |slide|
   slide.title
   slide.get_image_path
