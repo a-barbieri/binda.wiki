@@ -23,4 +23,6 @@ The main entry point is the `index.js`. To know more about how Webpack works ple
 
 Please comment your code as much as possible, so anyone that comes next can understand what you were doing.
 
+
+### Tests 
 To test the application run `rspec` from `test/dummy`.
