@@ -20,4 +20,4 @@ Done! Now you'll see the _Pages_ tab in your menu which will contain all your _p
 
 It's easier learning by doing than by reading. ;-)
 
-![Quick Start](./binda-tutorial-01-03.gif)
+[[https://github.com/lacolonia/binda/blob/master/binda-tutorial-01-03.gif]]
