@@ -10,8 +10,14 @@ Binda is a CMS with an intuitive out-of-the-box interface to manage and customiz
 
 Binda is based on `structure`s. A `structure` is the core element on which you can build any `component`. Every `structure` can have one or more `field-group`s which can be populated with several `field-setting`s. A `field-setting` is an instance of a field type that you can customise.
 
-Let's say your website needs a set of pages with a description and a excerpt. You can create a _Simple Page_ `structure` and add a field group to it. At that point you can set a _description_ and _excerpt_ `field-setting`s based both on a `Text` field type. Once done you will see the _Simple Page_ tab in your menu which will contain all your _simple pages_.
+Let's say your website needs a set of pages with a subtitle. That's super easy. 
+
+- create a _Page_ `structure`
+- go to General Details of _Page_ structure (see the small pencil icon)
+- set a _subtitle_ `field-setting`s based both on a `String` field type. 
+
+Done! Now you'll see the _Pages_ tab in your menu which will contain all your _pages_.
 
 It's easier learning by doing than by reading. ;-)
 
-TODO - add gif to explain interface.
+![Quick Start](./binda-tutorial-01-03.gif)
