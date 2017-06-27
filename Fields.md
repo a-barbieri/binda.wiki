@@ -2,7 +2,7 @@
 >
 > Please refer to the [official documentation](https://github.com/lacolonia/binda/wiki)
 
-### Field types
+## Field types
 
 Every field setting is based on a field type. You can create several field settings based on a single field type. Here below a list of field types available:
 
@@ -20,7 +20,7 @@ Every field setting is based on a field type. You can create several field setti
 | Repeater | Store multiple instances of a field or a collection of fields |
 
 
-### How to get field content
+## How to get field content
 
 Every field setting has a unique `slug`. The default `slug` is made of the * structure name + field group name + field setting name *. If it's a child of a `repeater` the slug will include the `repeater` slug as well. You can customise the `slug` as you like keeping in mind that there every `slug` can be attach to only one field setting. 
 
@@ -37,7 +37,7 @@ In your controller you can access the `component` instance (at the moment `compo
 # => 'Hellow world'
 ```
 
-### Component helpers
+## Component helpers
 
 Here below a list of helpers. These helpers are methods of the `Binda:Component` and the must be called on an instance in order to work. See [How to get field content](How-to-get-field-content).
 
@@ -67,7 +67,7 @@ Here below a list of helpers. These helpers are methods of the `Binda:Component`
 |`has_repeater( slug )`| Returns `true/false`|
 |`get_repeater( slug )`| Returns an array of repeaters. See next session for more details. |
 
-### Repeaters
+## Repeaters
 Every field settings generate a single field instance. Repeaters are group of fields that can have more than one field instance. On the field setting side you can add to a repeater as many fields as you need. On the component side you have the possibility to create several instances of the same group of fields belonging to that repeater.
 
 An example: imagine you setup a repeater with two children, a string and a asset field.
