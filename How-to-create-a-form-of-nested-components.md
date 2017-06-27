@@ -3,8 +3,6 @@
 > Please refer to the [official documentation](https://github.com/lacolonia/binda/wiki)
 > ## This is not available yet
 
-## How to create a form of nested components
-
 Let's say you have a component which depends on another components and you want your user to edit both of them in the same form. No problem.
 
 ```Ruby
@@ -35,5 +33,5 @@ Let's say you have a component which depends on another components and you want 
 ```
 
 ### TODO add accepted_nested_attributes_for :component in Binda::Structure
-### TODO add version without Simple Form jam.
+### TODO add version without Simple Form gem.
 ### TODO add ancestry to Binda::Component.
