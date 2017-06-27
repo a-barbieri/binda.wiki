@@ -2,30 +2,36 @@
 >
 > Please refer to the [official documentation](https://github.com/lacolonia/binda/wiki)
 
+### Installation
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'binda', github: 'lacolonia/binda'
+gem 'binda', '~> 0.0.3'
 ```
 
-And then execute:
+Then execute:
 ```bash
-$ bundle install
+$ bundle
 ```
 
-Finally run the installation process:
-```bash
-$ rails generate binda:install
+To install Binda run the installer from terminal. 
+``` bash
+$ rails g binda:install
 ```
 
-### IMPORTANT
-Installation must be done once on `development` environment to avoid conflicts. (TODO check conflicts)
+Now you are good to go. Good job!
 
-### Install demo application (TODO)
+### Installation details
 
-### Requirements
-Binda has some dependencies which you might need to update if you have a very specific environment.
+**In order to avoid conflicts execute the installer once.** Running the installer for each application environment will cause issues with users' passwords. We recommend to install Binda locally and then copy the local database on each environment.
+
+If you need to re-install Binda and reset initial database settings (such as username and password for example) execute the following command from the application root.
+
+``` bash
+$ rails g binda:setup
+```
+
+### Specific needs
+In order to use Carrierwave to process images you need to run MiniMagik. Please refer to [Carrierwave documentation](https://github.com/carrierwaveuploader/carrierwave#using-minimagick) to find more information.
 
 If you are not going to use Rails default ORM please check [Carrierwave documentation](https://github.com/carrierwaveuploader/carrierwave#datamapper-mongoid-sequel) and [Devise documentation](https://github.com/plataformatec/devise#other-orms).
-
-In order to use Carrierwave to process images you need to run MiniMagik. Please refer to [Carrierwave documentation](https://github.com/carrierwaveuploader/carrierwave#using-minimagick) to find more information.
