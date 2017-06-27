@@ -2,7 +2,7 @@
 >
 > Please refer to the [official documentation](https://github.com/lacolonia/binda/wiki)
 
-### Components
+## Components
 
 `Components` are instances of a `Structure`.
 
