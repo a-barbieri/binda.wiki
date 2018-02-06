@@ -21,6 +21,11 @@ At this point you can update the db by running the following line from terminal:
 rails db:migrate
 ```
 
+Now it's possible to update any previous `Binda::Image` by running the following task.
+```
+rails binda:update_image_details
+```
+
 ## Deprecated methods
 
 |old method|new method|
