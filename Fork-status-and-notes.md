@@ -2,6 +2,7 @@
 
 [![Build Status](https://travis-ci.org/a-barbieri/binda.svg?branch=master)](https://travis-ci.org/a-barbieri/binda)
 
+## How to upgrade
 In order to add image details related to width, height and content type create a new migration by running these from terminal:
 ```
 rails generate migration addFileSizeAndContentType
@@ -20,17 +21,18 @@ At this point you can update the db by running the following line from terminal:
 rails db:migrate
 ```
 
-## DEPRECATION
+## Deprecated methods
 
 |old method|new method|
 |has_repeater|has_repeaters|
 |get_repeater|get_repeaters|
 |get_selection_choice|get_selection_choices|
 
-## NEW FEATURES
+## New features
 `Binda::Image` now stores size, dimension and mime type of the image.
 You can retrieve those details with the following methods.
-```
+
+```ruby
 image_setting = Binda::FieldSetting.find_by(slug: 'my-image')
 component = Binda::Component.first
 get_image_size('my-image')
